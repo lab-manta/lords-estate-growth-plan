@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 70" fill="none" aria-hidden="true">
+  <style>
+    .far,.near{transform-box:view-box;transform-origin:56px 35px}
+    .far{animation:far-wing 1.45s ease-in-out infinite}
+    .near{animation:near-wing 1.45s ease-in-out infinite}
+    @keyframes far-wing{0%,36%,100%{transform:rotate(-7deg) scaleY(.79)}15%{transform:rotate(8deg) scaleY(.27)}27%{transform:rotate(-10deg) scaleY(.94)}}
+    @keyframes near-wing{0%,36%,100%{transform:rotate(7deg) scaleY(.92)}15%{transform:rotate(-11deg) scaleY(.3)}27%{transform:rotate(11deg) scaleY(1.03)}}
+    @media (prefers-reduced-motion:reduce){.far,.near{animation:none}}
+  </style>
+  <g stroke="#473b43" stroke-width=".7" stroke-linejoin="round">
+    <path class="far" d="M54 35Q42 24 36 6Q44 10 53 21Q61 23 65 33Q63 37 56 39Z" fill="#8a7975"/>
+    <path d="M55 34Q65 32 69 29Q76 24 80 30L83 32L78 34Q72 36 70 39Q62 44 53 41L38 44L23 55L30 43L10 46L29 39Q40 38 47 36Z" fill="#61575a"/>
+    <path d="M55 39Q64 41 71 35Q73 35 76 34Q71 39 65 42Q59 44 54 41Z" fill="#ae9383" stroke="none"/>
+    <path class="near" d="M57 37Q50 35 44 31Q32 27 18 20Q29 20 38 23Q31 17 19 9Q36 13 52 24Q60 27 65 33Q64 38 57 37Z" fill="#695f65"/>
+  </g>
+  <path d="M75 29Q77 29 78 31L74 31Z" fill="#9c7569"/>
+  <circle cx="77" cy="29.7" r=".68" fill="#342e32"/>
+</svg>
