@@ -190,9 +190,9 @@ img{display:block;max-width:100%}
 .visit-questions dl{margin:10px 0 0}
 .visit-questions dt{font-weight:bold}
 .visit-questions dd{margin:3px 0 14px}
-.letter-stamps{position:absolute;width:39%;height:75%;right:4%;top:6%;display:flex;justify-content:space-around;align-items:center}
-.letter-stamps img{height:75%;width:25%;object-fit:contain;transform:rotate(-7deg)}
-.letter-stamps img:nth-child(2){transform:rotate(8deg) translateY(-5%)}
+
+
+
 footer{padding:2.5% 8% 5%;text-align:center;background:var(--paper) var(--surface);overflow:hidden}
 footer:before,footer:after{content:"";position:absolute;z-index:-1;bottom:-18%;width:30%;height:89%;background:bottom left/contain no-repeat url("assets/ode/branch-left.png");opacity:.67}
 footer:before{left:-4%}
@@ -274,7 +274,7 @@ footer:after{right:-4%;background-image:url("assets/ode/branch-right.png");backg
   .album-card figcaption{font-size:13px}
   .letters{padding:54px 6.4% 32px}
   .visit-copy{max-width:100%}
-  .letter-stamps{position:relative;inset:auto;width:98%;height:140px;margin:25px 0 0}
+
   .footer-links{gap:6%;flex-wrap:wrap;text-align:left}
   .footer-brand{margin-bottom:24px}
   .footer-links div{flex:1 1 84px}
@@ -306,3 +306,44 @@ html.motion-paused .flip-inner{transition:none}
 .evening{--landscape:url("assets/ode/album-evening.webp")}
 .gallery-hour:before{background-image:var(--landscape);background-position:center center;filter:none}
 .gallery-hour:after{opacity:.12}
+
+.letters{
+  display:grid;
+  grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr);
+  grid-template-areas:"invite map" "help map";
+  align-content:center;
+  column-gap:clamp(2rem, 6vw, 7rem);
+  padding:clamp(2.75rem, 5vw, 5rem) 8%;
+}
+.visit-copy{grid-area:invite;max-width:none;align-self:end}
+.visit-copy p:not(.kicker),.visit-help{font-size:clamp(14px, 1.1vw, 16px)}
+.visit-link{
+  display:inline-flex;align-items:center;min-height:48px;
+  padding:.7rem 1.25rem;border:1px solid var(--red);
+  color:var(--ivory);background:var(--red);font-size:15px;
+}
+.visit-link:hover{background:#742526}
+.visit-help{grid-area:help;align-self:start;padding-top:1rem}
+.visit-help>p a,.map-directions{display:inline-flex;align-items:center;min-height:44px}
+.visit-questions{margin-top:0;font-size:14px}
+.visit-questions summary{line-height:1.5;min-height:44px;padding-block:12px}
+.location-postcard{
+  grid-area:map;align-self:start;
+  padding:clamp(7px, .85vw, 12px);
+  background:var(--ivory);border:1px solid #c8ab8c;box-shadow:3px 4px 0 #87554222;
+}
+.location-postcard iframe{display:block;width:100%;height:clamp(224px, 20vw, 300px);border:0}
+.location-postcard address{font-style:normal;padding:12px 8px 0}
+.map-directions{margin-inline:8px;color:var(--red)}
+@media(max-width:700px){
+  .letters{grid-template-columns:1fr;grid-template-areas:"invite" "map" "help";gap:1.15rem;padding:2.5rem 6.4%}
+  .visit-help{padding:0}
+  .story p:not(.kicker){font-size:15px}
+  .menu-open,.film-link,.motion,.menu-close,.film-close{min-width:44px;min-height:44px}
+  .gather-copy .under,.album-intro nav a,.footer-links a,.header-book,.phone-dock a{min-height:44px;display:inline-flex;align-items:center}
+  .footer-links{display:grid;grid-template-columns:1fr;gap:1.25rem}
+  .footer-links a{display:flex;width:fit-content;font-size:14px}
+  .footer-links address{font-size:14px}
+  .footer-links h2{margin-bottom:4px}
+  .phone-dock a:last-child{background:var(--red);color:var(--ivory);padding-inline:9px;font-size:11px}
+}
