@@ -2,7 +2,7 @@
 @font-face{font-family:Estate Courier;src:url("assets/type/courier-prime-italic.woff2") format("woff2");font-style:italic;font-display:swap}
 @font-face{font-family:Estate Hand;src:url("assets/type/amatic-sc-normal.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Estate Serif;src:url("assets/cormorant.woff2") format("woff2");font-display:swap}
-:root{--ink:#452a26;--red:#922c2d;--paper:#f1d3ca;--ivory:#fffaf0;--surface:url("assets/type/paper.webp");--hand:"Estate Hand","Arial Narrow",sans-serif;--mono:"Estate Courier","Courier New",monospace}
+:root{--ink:#452a26;--red:#922c2d;--paper:#f1d3ca;--ivory:#fffaf0;--surface:url("assets/type/paper.webp?v=2");--hand:"Estate Hand","Arial Narrow",sans-serif;--mono:"Estate Courier","Courier New",monospace}
 *{box-sizing:border-box}
 html{scroll-padding-top:70px}
 body{margin:0;background:#f6e9d3;color:var(--ink);font:15px/1.45 var(--mono)}
@@ -180,6 +180,7 @@ img{display:block;max-width:100%}
 .album-card figcaption{margin-top:9px;text-align:center;font-size:clamp(11px,.87vw,15px);color:#fffdf2;text-shadow:0 1px 3px #1b2216,0 0 6px #1b2216;background:#322c253d}
 .outro{display:grid;place-items:center;min-height:clamp(110px,11.9vw,190px)}
 .cartouche{position:relative;padding:16px 25px;text-align:center;font:italic clamp(14px,1.2vw,19px)/1.4 var(--mono);color:#653b34;background:#d9d5b7;outline:1px dashed #aa8468;border:5px solid #e6ddc4;transform:rotate(-1.5deg);text-decoration:none}
+.cartouche:focus-visible{outline:3px solid #316487;outline-offset:6px}
 .cartouche:hover,.visit-link:hover{background:#e1cfad}
 .letters{position:relative;min-height:clamp(230px,20vw,350px);padding:4.5% 4.5% 3%;overflow:hidden}
 .visit-copy{max-width:48%}
